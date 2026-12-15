@@ -8,7 +8,6 @@ I enjoy solving computer problems, analyzing logs, configuring systems and helpi
 
 ## 🔧 Tools & Technologies
   ![PowerShell](https://img.shields.io/badge/PowerShell-%23012456.svg?style=for-the-badge&logoColor=white)
-  ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
   ![Windows Server](https://img.shields.io/badge/Windows%20Server-%230078D6.svg?style=for-the-badge&logoColor=white)
   ![T-SQL](https://img.shields.io/badge/T--SQL-%23CC2927.svg?style=for-the-badge&logoColor=white)
 
